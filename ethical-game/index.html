@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>A Day of an IT Professional</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <h1>A Day of an IT Professional</h1>
+        <p class="subtitle">
+          Scenario-based ethics game for undergraduate IT students.
+        </p>
+      </header>
+
+      <section id="intro" class="card">
+        <h2>Mission</h2>
+        <p>
+          You are a junior IT professional. During your workday, you will face
+          difficult situations and must choose what to do.
+        </p>
+        <p>
+          Your choices are evaluated against ethical theories:
+          <strong
+            >Subjective Relativism, Cultural Relativism, Utilitarianism, Ethical
+            Egoism, and Virtue Ethics.</strong
+          >
+        </p>
+        <button id="start-btn">Start Game</button>
+      </section>
+
+      <section id="scenario" class="card hidden" aria-live="polite">
+        <div class="meta">
+          <span id="progress"></span>
+          <span id="score"></span>
+        </div>
+        <h2 id="scenario-title"></h2>
+        <p id="scenario-text"></p>
+        <div id="choices" class="choices"></div>
+      </section>
+
+      <section id="feedback" class="card hidden" aria-live="polite">
+        <h2 id="feedback-title"></h2>
+        <p id="feedback-text"></p>
+        <p id="feedback-theory" class="theory"></p>
+        <button id="next-btn">Next</button>
+      </section>
+
+      <section id="results" class="card hidden" aria-live="polite">
+        <h2>End of Day Review</h2>
+        <p id="final-score"></p>
+        <ul id="summary-list"></ul>
+        <button id="restart-btn">Play Again</button>
+      </section>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
